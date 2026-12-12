@@ -1,0 +1,75 @@
+﻿{
+    "created":  "2026-12-12T05:30:06.921Z",
+    "updated":  "2026-12-12T05:30:06.921Z",
+    "rvn":  0,
+    "wipeNumber":  1,
+    "accountId":  "",
+    "profileId":  "valorant_ceremonies",
+    "version":  "13.11.00.6022148",
+    "items":  {
+                  "1e71c55c-476e-24ac-0687-e48b547dbb35":  {
+                                                               "templateId":  "ValorantCeremony:1e71c55c-476e-24ac-0687-e48b547dbb35",
+                                                               "attributes":  {
+                                                                                  "uuid":  "1e71c55c-476e-24ac-0687-e48b547dbb35",
+                                                                                  "displayName":  "ACE",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/AceCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "b41f4d69-4f9d-ffa9-2be8-e2878cf7f03b":  {
+                                                               "templateId":  "ValorantCeremony:b41f4d69-4f9d-ffa9-2be8-e2878cf7f03b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "b41f4d69-4f9d-ffa9-2be8-e2878cf7f03b",
+                                                                                  "displayName":  "CLOSER",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/CloserCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "a6100421-4ecb-bd55-7c23-e4899643f230":  {
+                                                               "templateId":  "ValorantCeremony:a6100421-4ecb-bd55-7c23-e4899643f230",
+                                                               "attributes":  {
+                                                                                  "uuid":  "a6100421-4ecb-bd55-7c23-e4899643f230",
+                                                                                  "displayName":  "CLUTCH",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/ClutchCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "eb651c62-421f-98fc-8008-68bee9ec942d":  {
+                                                               "templateId":  "ValorantCeremony:eb651c62-421f-98fc-8008-68bee9ec942d",
+                                                               "attributes":  {
+                                                                                  "uuid":  "eb651c62-421f-98fc-8008-68bee9ec942d",
+                                                                                  "displayName":  "FLAWLESS",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/FlawlessCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "87c91747-4de4-635e-a64b-6ba4faeeae78":  {
+                                                               "templateId":  "ValorantCeremony:87c91747-4de4-635e-a64b-6ba4faeeae78",
+                                                               "attributes":  {
+                                                                                  "uuid":  "87c91747-4de4-635e-a64b-6ba4faeeae78",
+                                                                                  "displayName":  "TEAM ACE",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/TeamAceCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "bf94f35e-4794-8add-dc7d-fb90a08d3d04":  {
+                                                               "templateId":  "ValorantCeremony:bf94f35e-4794-8add-dc7d-fb90a08d3d04",
+                                                               "attributes":  {
+                                                                                  "uuid":  "bf94f35e-4794-8add-dc7d-fb90a08d3d04",
+                                                                                  "displayName":  "THRIFTY",
+                                                                                  "assetPath":  "ShooterGame/Content/Ceremonies/ThriftyCeremony_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           }
+              },
+    "stats":  {
+                  "attributes":  {
+                                     "sourceUrl":  "https://valorant-api.com/v1/ceremonies",
+                                     "sourceStatus":  200,
+                                     "recordCount":  6,
+                                     "gameBranch":  "release-13.11",
+                                     "gameBuildVersion":  "8"
+                                 }
+              },
+    "commandRevision":  0
+}
