@@ -1,0 +1,861 @@
+﻿{
+    "created":  "2026-12-12T05:30:06.921Z",
+    "updated":  "2026-12-12T05:30:06.921Z",
+    "rvn":  0,
+    "wipeNumber":  1,
+    "accountId":  "",
+    "profileId":  "valorant_gamemodes",
+    "version":  "13.11.00.6022148",
+    "items":  {
+                  "1cd8901f-47af-49cb-d758-e2afd0eb2a39":  {
+                                                               "templateId":  "ValorantGameMode:1cd8901f-47af-49cb-d758-e2afd0eb2a39",
+                                                               "attributes":  {
+                                                                                  "uuid":  "1cd8901f-47af-49cb-d758-e2afd0eb2a39",
+                                                                                  "displayName":  "All Random One Site",
+                                                                                  "description":  "LIMITED TIME: Plant/defuse mode. One site, random agents, free loadouts, way more ultimates. First to 5 wins.",
+                                                                                  "duration":  "10-15 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::EquippableCacheRecycling",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AssignRandomAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipPregame",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AllowUnownedAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UseAllAbilityCooldowns",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/1cd8901f-47af-49cb-d758-e2afd0eb2a39/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/1cd8901f-47af-49cb-d758-e2afd0eb2a39/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/AROS/AROS_GameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d7a1dbca-4c9d-a55f-633d-7aaccec323ff":  {
+                                                               "templateId":  "ValorantGameMode:d7a1dbca-4c9d-a55f-633d-7aaccec323ff",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d7a1dbca-4c9d-a55f-633d-7aaccec323ff",
+                                                                                  "displayName":  "All Random One Site: Replication",
+                                                                                  "description":  "Plant/defuse mode. One site, random agent per team, free loadouts, way more ultimates. First to 5 wins.",
+                                                                                  "duration":  null,
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::ForceSameAgentPerTeam",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  null,
+                                                                                  "listViewIconTall":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/AROS/AROS_Replication/AROS_Replication_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "106cc7b7-444a-14e5-4ac6-5eadb9864b67":  {
+                                                               "templateId":  "ValorantGameMode:106cc7b7-444a-14e5-4ac6-5eadb9864b67",
+                                                               "attributes":  {
+                                                                                  "uuid":  "106cc7b7-444a-14e5-4ac6-5eadb9864b67",
+                                                                                  "displayName":  "Gauntlet: Glitched",
+                                                                                  "description":  "16 players. 8 duos. 1 team remains. Pair up, build your agent, and chase the upgrades that glitch into something new.",
+                                                                                  "duration":  "10-15 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  true,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DisableFogOfWar",
+                                                                                                                   "state":  false
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::EnableTeamNumber",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::PlayerInteractionsRespectPlayspace",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DynamicPlayspaceCulling",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UseTeamNumbers",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SpectateEnemiesAsAllies",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::EnableGamePhaseAmbientAudio",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::EnableVoiceOverAudioOcclusion",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SublevelVisibilityCulling",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::NoValidViewTargetCameraReady",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UnequipByOverrideHolsteringBehavior",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AllowUnownedAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::ReevaluateSpectateTargetOnNewRound",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::EnableAdvancedSpectatePriority",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/106cc7b7-444a-14e5-4ac6-5eadb9864b67/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/106cc7b7-444a-14e5-4ac6-5eadb9864b67/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/AbilityDraftArena/AbilityDraftArenaGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "96bd3920-4f36-d026-2b28-c683eb0bcac5":  {
+                                                               "templateId":  "ValorantGameMode:96bd3920-4f36-d026-2b28-c683eb0bcac5",
+                                                               "attributes":  {
+                                                                                  "uuid":  "96bd3920-4f36-d026-2b28-c683eb0bcac5",
+                                                                                  "displayName":  "Standard",
+                                                                                  "description":  "Plant/defuse mode. Unranked matches, full map pool, attack and defend, classic gameplay. First to 13 wins.",
+                                                                                  "duration":  "30-40 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  true,
+                                                                                  "allowsCustomGameReplays":  true,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AccoladesEnabled",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/96bd3920-4f36-d026-2b28-c683eb0bcac5/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/96bd3920-4f36-d026-2b28-c683eb0bcac5/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/Bomb/BombGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "a8790ec5-4237-f2f0-e93b-08a8e89865b2":  {
+                                                               "templateId":  "ValorantGameMode:a8790ec5-4237-f2f0-e93b-08a8e89865b2",
+                                                               "attributes":  {
+                                                                                  "uuid":  "a8790ec5-4237-f2f0-e93b-08a8e89865b2",
+                                                                                  "displayName":  "Deathmatch",
+                                                                                  "description":  "Elimination mode. All gunplay, respawn instantly, no abilities, no economy. First to 40 kills wins.",
+                                                                                  "duration":  "7-9 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  false,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  [
+                                                                                                    "EAresTeamRole::FreeForAll"
+                                                                                                ],
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::AllowShoppingWhileDead",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AssignRandomAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipPregame",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::ShippingAgentsOnly",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/a8790ec5-4237-f2f0-e93b-08a8e89865b2/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/a8790ec5-4237-f2f0-e93b-08a8e89865b2/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/Deathmatch/DeathmatchGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "1a4a3fd5-4966-62cb-7fe4-15b0317f5c80":  {
+                                                               "templateId":  "ValorantGameMode:1a4a3fd5-4966-62cb-7fe4-15b0317f5c80",
+                                                               "attributes":  {
+                                                                                  "uuid":  "1a4a3fd5-4966-62cb-7fe4-15b0317f5c80",
+                                                                                  "displayName":  "Knockout",
+                                                                                  "description":  "LIMITED TIME: Elimination mode. Round-based, takedowns revive teammates, push the line, fight together. First to 4 rounds wins.",
+                                                                                  "duration":  "10-15 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  true,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DisableFogOfWar",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::AllowShoppingWhileDead",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::EquippableCacheRecycling",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::EnableGamepadVotingUI",
+                                                                                                                   "state":  false
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::DestroyAbilitiesOnDeath",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  false
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::PreventAbilityRecharge",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UseAllAbilityCooldowns",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::DownedCharactersCanGiveUp",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AllowAutomaticRemakeVote",
+                                                                                                                    "state":  false
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/1a4a3fd5-4966-62cb-7fe4-15b0317f5c80/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/1a4a3fd5-4966-62cb-7fe4-15b0317f5c80/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/Dodgeball/Dodgeball_GameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d2d0f229-4514-517a-b10a-aaa0ef0d4a67":  {
+                                                               "templateId":  "ValorantGameMode:d2d0f229-4514-517a-b10a-aaa0ef0d4a67",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d2d0f229-4514-517a-b10a-aaa0ef0d4a67",
+                                                                                  "displayName":  "Bot Match",
+                                                                                  "description":  null,
+                                                                                  "duration":  null,
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  4,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::FillWithBots",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::ContextAwareModuleEnabled",
+                                                                                                                    "state":  false
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AllowDropOut",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/d2d0f229-4514-517a-b10a-aaa0ef0d4a67/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/d2d0f229-4514-517a-b10a-aaa0ef0d4a67/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/ExamplePlayerTestBot/BotTrainingMatch_GameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "75b7b658-472c-0264-cbe6-049abf14f54b":  {
+                                                               "templateId":  "ValorantGameMode:75b7b658-472c-0264-cbe6-049abf14f54b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "75b7b658-472c-0264-cbe6-049abf14f54b",
+                                                                                  "displayName":  "Retake",
+                                                                                  "description":  "LIMITED TIME: Defuse/Protect mode. Pre-planted spike, 3v3 teams, escalating loadouts, randomized ability selection. First to 5 wins.",
+                                                                                  "duration":  "8-12 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::FootIK",
+                                                                                                                   "state":  false
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::IsOvertimeWinByTwo",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/75b7b658-472c-0264-cbe6-049abf14f54b/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/75b7b658-472c-0264-cbe6-049abf14f54b/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/FortCollins/FortCollins_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "a4ed6518-4741-6dcb-35bd-f884aecdc859":  {
+                                                               "templateId":  "ValorantGameMode:a4ed6518-4741-6dcb-35bd-f884aecdc859",
+                                                               "attributes":  {
+                                                                                  "uuid":  "a4ed6518-4741-6dcb-35bd-f884aecdc859",
+                                                                                  "displayName":  "Escalation",
+                                                                                  "description":  "Elimination mode. Team arsenal, weapon progression, eliminate to advance, race to finish. First to complete wins.",
+                                                                                  "duration":  "7-9 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  "You’ve reached the checkpoint",
+                                                                                  "customDefeatMessage":  "Enemies reached the checkpoint",
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DeathmatchEncourageFarSpawning",
+                                                                                                                   "state":  false
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AssignRandomAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipPregame",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/a4ed6518-4741-6dcb-35bd-f884aecdc859/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/a4ed6518-4741-6dcb-35bd-f884aecdc859/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/GunGame/GunGameTeamsGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "e086db66-47fd-e791-ca81-06a645ac7661":  {
+                                                               "templateId":  "ValorantGameMode:e086db66-47fd-e791-ca81-06a645ac7661",
+                                                               "attributes":  {
+                                                                                  "uuid":  "e086db66-47fd-e791-ca81-06a645ac7661",
+                                                                                  "displayName":  "Team Deathmatch",
+                                                                                  "description":  "Elimination mode. Two teams, unique maps, recharging abilities, constant action. First to 100 kills wins.",
+                                                                                  "duration":  "8-10 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::AllowShoppingWhileDead",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::EquippableCacheRecycling",
+                                                                                                                   "state":  true
+                                                                                                               },
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DisableFogOfWar",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::DestroyAbilitiesOnDeath",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::PipAbilityCasting",
+                                                                                                                    "state":  false
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::PreventAbilityRecharge",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UseAllAbilityCooldowns",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::DownedCharactersCanGiveUp",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::UseInDevWeapons",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AccoladesEnabled",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/e086db66-47fd-e791-ca81-06a645ac7661/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/e086db66-47fd-e791-ca81-06a645ac7661/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/HURM/HURM_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "2b470a47-40e0-ad02-73b4-7f8585fa108c":  {
+                                                               "templateId":  "ValorantGameMode:2b470a47-40e0-ad02-73b4-7f8585fa108c",
+                                                               "attributes":  {
+                                                                                  "uuid":  "2b470a47-40e0-ad02-73b4-7f8585fa108c",
+                                                                                  "displayName":  "Basic Training",
+                                                                                  "description":  "Replay the tutorial!",
+                                                                                  "duration":  null,
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  true,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::RemoveDeletedFXCsFromPool",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipPregame",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AssignRandomAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::DisableShopSelling",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/2b470a47-40e0-ad02-73b4-7f8585fa108c/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/2b470a47-40e0-ad02-73b4-7f8585fa108c/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/NPEV2/NPEV2_GameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d2b4e425-4cab-8d95-eb26-bb9b444551dc":  {
+                                                               "templateId":  "ValorantGameMode:d2b4e425-4cab-8d95-eb26-bb9b444551dc",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d2b4e425-4cab-8d95-eb26-bb9b444551dc",
+                                                                                  "displayName":  "Onboarding",
+                                                                                  "description":  null,
+                                                                                  "duration":  null,
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  true,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  null,
+                                                                                  "displayIcon":  null,
+                                                                                  "listViewIconTall":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/NewPlayerExperience/NPEGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4744698a-4513-dc96-9c22-a9aa437e4a58":  {
+                                                               "templateId":  "ValorantGameMode:4744698a-4513-dc96-9c22-a9aa437e4a58",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4744698a-4513-dc96-9c22-a9aa437e4a58",
+                                                                                  "displayName":  "Replication",
+                                                                                  "description":  "Same rules as unrated, but all players on the same team are the same agent. Set credits per round, first to 5 rounds wins.",
+                                                                                  "duration":  "10-15 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  4,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::MajorityVoteAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::IsOvertimeWinByTwo",
+                                                                                                                    "state":  false
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/4744698a-4513-dc96-9c22-a9aa437e4a58/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/4744698a-4513-dc96-9c22-a9aa437e4a58/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/OneForAll/OneForAll_GameMode_DataAsset_Desktop"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "e921d1e6-416b-c31f-1291-74930c330b7b":  {
+                                                               "templateId":  "ValorantGameMode:e921d1e6-416b-c31f-1291-74930c330b7b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "e921d1e6-416b-c31f-1291-74930c330b7b",
+                                                                                  "displayName":  "Spike Rush",
+                                                                                  "description":  "Plant/defuse mode. Random weapons, powerup orbs, five spikes, shorter rounds. First to 4 wins.",
+                                                                                  "duration":  "8-12 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  3,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AccoladesEnabled",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/e921d1e6-416b-c31f-1291-74930c330b7b/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/e921d1e6-416b-c31f-1291-74930c330b7b/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/QuickBomb/QuickBombGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "e2dc3878-4fe5-d132-28f8-3d8c259efcc6":  {
+                                                               "templateId":  "ValorantGameMode:e2dc3878-4fe5-d132-28f8-3d8c259efcc6",
+                                                               "attributes":  {
+                                                                                  "uuid":  "e2dc3878-4fe5-d132-28f8-3d8c259efcc6",
+                                                                                  "displayName":  "The Range",
+                                                                                  "description":  "Warm up with all weapons and agents unlocked!",
+                                                                                  "duration":  null,
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  true,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::ContextAwareModuleEnabled",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/e2dc3878-4fe5-d132-28f8-3d8c259efcc6/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/e2dc3878-4fe5-d132-28f8-3d8c259efcc6/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/ShootingRange/ShootingRangeGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "0e9805d8-4af6-5ffb-f467-55806a6bc484":  {
+                                                               "templateId":  "ValorantGameMode:0e9805d8-4af6-5ffb-f467-55806a6bc484",
+                                                               "attributes":  {
+                                                                                  "uuid":  "0e9805d8-4af6-5ffb-f467-55806a6bc484",
+                                                                                  "displayName":  "Skirmish",
+                                                                                  "description":  "Fast elimination battles on small-scale maps, customizable with cheats. First to 10 rounds wins.",
+                                                                                  "duration":  "5-10 MINS",
+                                                                                  "customTimerLabel":  "OVERTIME",
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  0,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::AllowShoppingWhileDead",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipUltimateAbilityReadyVO",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/0e9805d8-4af6-5ffb-f467-55806a6bc484/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/0e9805d8-4af6-5ffb-f467-55806a6bc484/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/Skirmish/SkirmishGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d08c45fe-4415-edcf-65a3-45885cc4349b":  {
+                                                               "templateId":  "ValorantGameMode:d08c45fe-4415-edcf-65a3-45885cc4349b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d08c45fe-4415-edcf-65a3-45885cc4349b",
+                                                                                  "displayName":  "Skirmish: Ascension",
+                                                                                  "description":  "Fast elimination battles on small-scale maps, customizable with cheats. First to 10 rounds wins.",
+                                                                                  "duration":  "5-10 MINS",
+                                                                                  "customTimerLabel":  "OVERTIME",
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  "EEconomyTypes::Other",
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  0,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::AllowShoppingWhileDead",
+                                                                                                                   "state":  true
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::RoundOvertimeEnabled",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipUltimateAbilityReadyVO",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::EnablePregameAgentAllowList",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AllowUnownedAgents",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/d08c45fe-4415-edcf-65a3-45885cc4349b/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/d08c45fe-4415-edcf-65a3-45885cc4349b/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/SkirmishAscension/SkirmishAscensionGameModePrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "57038d6d-49b1-3a74-c5ef-3395d9f23a97":  {
+                                                               "templateId":  "ValorantGameMode:57038d6d-49b1-3a74-c5ef-3395d9f23a97",
+                                                               "attributes":  {
+                                                                                  "uuid":  "57038d6d-49b1-3a74-c5ef-3395d9f23a97",
+                                                                                  "displayName":  "Snowball Fight",
+                                                                                  "description":  "Launch snowballs, open presents, and ice skate in this fast festive 5v5 team deathmatch. No abilities, first to 50 kills wins.",
+                                                                                  "duration":  "5-7 MINS",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  false,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  -1,
+                                                                                  "teamRoles":  [
+                                                                                                    "EAresTeamRole::Attacker",
+                                                                                                    "EAresTeamRole::Defender"
+                                                                                                ],
+                                                                                  "gameFeatureOverrides":  [
+                                                                                                               {
+                                                                                                                   "featureName":  "EGameFeatureToggleName::DeathmatchEncourageFarSpawning",
+                                                                                                                   "state":  false
+                                                                                                               }
+                                                                                                           ],
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AssignRandomAgents",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::SkipPregame",
+                                                                                                                    "state":  true
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::CombatReportOnlyShowLastLife",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/57038d6d-49b1-3a74-c5ef-3395d9f23a97/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/57038d6d-49b1-3a74-c5ef-3395d9f23a97/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/SnowballFight/SnowballFightGameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "5d0f264b-4ebe-cc63-c147-809e1374484b":  {
+                                                               "templateId":  "ValorantGameMode:5d0f264b-4ebe-cc63-c147-809e1374484b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "5d0f264b-4ebe-cc63-c147-809e1374484b",
+                                                                                  "displayName":  "Swiftplay",
+                                                                                  "description":  "Plant/defuse mode. Quicker matches, same core rules, same objectives, accelerated economy. First to 5 wins.",
+                                                                                  "duration":  "10-15 MIN",
+                                                                                  "customTimerLabel":  null,
+                                                                                  "customVictoryMessage":  null,
+                                                                                  "customDefeatMessage":  null,
+                                                                                  "economyType":  null,
+                                                                                  "allowsMatchTimeouts":  false,
+                                                                                  "allowsCustomGameReplays":  true,
+                                                                                  "isTeamVoiceAllowed":  true,
+                                                                                  "isMinimapHidden":  false,
+                                                                                  "orbCount":  1,
+                                                                                  "roundsPerHalf":  4,
+                                                                                  "teamRoles":  null,
+                                                                                  "gameFeatureOverrides":  null,
+                                                                                  "gameRuleBoolOverrides":  [
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::IsOvertimeWinByTwo",
+                                                                                                                    "state":  false
+                                                                                                                },
+                                                                                                                {
+                                                                                                                    "ruleName":  "EGameRuleBoolName::AccoladesEnabled",
+                                                                                                                    "state":  true
+                                                                                                                }
+                                                                                                            ],
+                                                                                  "displayIcon":  "https://media.valorant-api.com/gamemodes/5d0f264b-4ebe-cc63-c147-809e1374484b/displayicon.png",
+                                                                                  "listViewIconTall":  "https://media.valorant-api.com/gamemodes/5d0f264b-4ebe-cc63-c147-809e1374484b/listviewicontall.png",
+                                                                                  "assetPath":  "ShooterGame/Content/GameModes/_Development/Swiftplay_EndOfRoundCredits/SwiftPlay_GameMode_PrimaryAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           }
+              },
+    "stats":  {
+                  "attributes":  {
+                                     "sourceUrl":  "https://valorant-api.com/v1/gamemodes",
+                                     "sourceStatus":  200,
+                                     "recordCount":  19,
+                                     "gameBranch":  "release-13.11",
+                                     "gameBuildVersion":  "8"
+                                 }
+              },
+    "commandRevision":  0
+}

@@ -1,0 +1,237 @@
+﻿{
+    "created":  "2026-12-12T05:30:06.921Z",
+    "updated":  "2026-12-12T05:30:06.921Z",
+    "rvn":  0,
+    "wipeNumber":  1,
+    "accountId":  "",
+    "profileId":  "valorant_events",
+    "version":  "13.11.00.6022148",
+    "items":  {
+                  "96682481-4f7b-6322-18bb-f1a76f91a35f":  {
+                                                               "templateId":  "ValorantEvent:96682481-4f7b-6322-18bb-f1a76f91a35f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "96682481-4f7b-6322-18bb-f1a76f91a35f",
+                                                                                  "displayName":  "Champions",
+                                                                                  "shortDisplayName":  "Champions Pass",
+                                                                                  "startTime":  "2022-08-23T14:00:00Z",
+                                                                                  "endTime":  "2022-09-21T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2022Champions_EventPass/Event_Champions_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "024d36a7-46e3-8a29-30c6-09a7fb81bebe":  {
+                                                               "templateId":  "ValorantEvent:024d36a7-46e3-8a29-30c6-09a7fb81bebe",
+                                                               "attributes":  {
+                                                                                  "uuid":  "024d36a7-46e3-8a29-30c6-09a7fb81bebe",
+                                                                                  "displayName":  "Lunar Celebration Event Pass",
+                                                                                  "shortDisplayName":  "LNY 2022",
+                                                                                  "startTime":  "2022-02-01T12:00:00Z",
+                                                                                  "endTime":  "2022-02-16T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2022LNY_Event_Pass/Event_2022LNY_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "700c7584-43b8-3e48-bde7-fa88f33da72f":  {
+                                                               "templateId":  "ValorantEvent:700c7584-43b8-3e48-bde7-fa88f33da72f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "700c7584-43b8-3e48-bde7-fa88f33da72f",
+                                                                                  "displayName":  "2022 Recall Pass",
+                                                                                  "shortDisplayName":  "Recall",
+                                                                                  "startTime":  "2022-12-14T14:00:00Z",
+                                                                                  "endTime":  "2023-01-05T00:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2022Recall_EventPass/Event_Recall_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "de4b227a-479a-a885-c2e3-7c9f066b8492":  {
+                                                               "templateId":  "ValorantEvent:de4b227a-479a-a885-c2e3-7c9f066b8492",
+                                                               "attributes":  {
+                                                                                  "uuid":  "de4b227a-479a-a885-c2e3-7c9f066b8492",
+                                                                                  "displayName":  "Champions 2023 Event Pass",
+                                                                                  "shortDisplayName":  "Champions Pass",
+                                                                                  "startTime":  "2023-08-04T21:00:00Z",
+                                                                                  "endTime":  "2023-08-29T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2023Champions_EventPass/Event_Champions2023_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "aa924ba5-440b-e620-fc96-d192b3eea137":  {
+                                                               "templateId":  "ValorantEvent:aa924ba5-440b-e620-fc96-d192b3eea137",
+                                                               "attributes":  {
+                                                                                  "uuid":  "aa924ba5-440b-e620-fc96-d192b3eea137",
+                                                                                  "displayName":  "2023 Horizons Event Pass",
+                                                                                  "shortDisplayName":  "2023 Horizons Pass",
+                                                                                  "startTime":  "2023-10-31T21:00:00Z",
+                                                                                  "endTime":  "2023-11-28T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2023HorizonsEventPass/Event_2023Horizons_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "5e96c1d7-427c-fea3-f8f0-77afce50170b":  {
+                                                               "templateId":  "ValorantEvent:5e96c1d7-427c-fea3-f8f0-77afce50170b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "5e96c1d7-427c-fea3-f8f0-77afce50170b",
+                                                                                  "displayName":  "Scales of Fortune Event Pass",
+                                                                                  "shortDisplayName":  "Scales of Fortune",
+                                                                                  "startTime":  "2024-02-07T22:00:00Z",
+                                                                                  "endTime":  "2024-02-28T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2024LNY_Event_Pass/Event_2024LNY_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "9a251c8f-4d56-76df-b338-13add9b4820f":  {
+                                                               "templateId":  "ValorantEvent:9a251c8f-4d56-76df-b338-13add9b4820f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "9a251c8f-4d56-76df-b338-13add9b4820f",
+                                                                                  "displayName":  "Collision Event Pass",
+                                                                                  "shortDisplayName":  "Collision",
+                                                                                  "startTime":  "2024-08-01T21:00:00Z",
+                                                                                  "endTime":  "2024-08-29T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2024Supernova_EventPass/Event_Supernova_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "8ef68504-420f-bc8a-beae-a4acaabee3dd":  {
+                                                               "templateId":  "ValorantEvent:8ef68504-420f-bc8a-beae-a4acaabee3dd",
+                                                               "attributes":  {
+                                                                                  "uuid":  "8ef68504-420f-bc8a-beae-a4acaabee3dd",
+                                                                                  "displayName":  "Year End Event Pass",
+                                                                                  "shortDisplayName":  "Year End",
+                                                                                  "startTime":  "2024-12-12T21:00:00Z",
+                                                                                  "endTime":  "2025-01-07T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2024_EOY_EventPass/Event_EOY24_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3ad0e339-4968-61f1-9564-f99d59e0dbc9":  {
+                                                               "templateId":  "ValorantEvent:3ad0e339-4968-61f1-9564-f99d59e0dbc9",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3ad0e339-4968-61f1-9564-f99d59e0dbc9",
+                                                                                  "displayName":  "Born To Burn Event Pass",
+                                                                                  "shortDisplayName":  "Burn",
+                                                                                  "startTime":  "2025-09-11T21:00:00Z",
+                                                                                  "endTime":  "2025-10-07T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2025Champs_EventPass/Event_Champs2025_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "e07bdb7a-4ab6-2088-2039-13869908bf15":  {
+                                                               "templateId":  "ValorantEvent:e07bdb7a-4ab6-2088-2039-13869908bf15",
+                                                               "attributes":  {
+                                                                                  "uuid":  "e07bdb7a-4ab6-2088-2039-13869908bf15",
+                                                                                  "displayName":  "V25 ENCORE EVENT PASS",
+                                                                                  "shortDisplayName":  "V25 ENCORE",
+                                                                                  "startTime":  "2025-12-11T21:00:00Z",
+                                                                                  "endTime":  "2026-01-06T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2025EOY_EventPass/Event_2025EOY_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "68143e6d-473a-0593-22a5-daadbe65807b":  {
+                                                               "templateId":  "ValorantEvent:68143e6d-473a-0593-22a5-daadbe65807b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "68143e6d-473a-0593-22a5-daadbe65807b",
+                                                                                  "displayName":  "Event_CNLaborDay_DisplayName",
+                                                                                  "shortDisplayName":  "Event_CNLaborDay_Shortened",
+                                                                                  "startTime":  "2025-01-24T22:00:00Z",
+                                                                                  "endTime":  "2025-02-13T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2025LNY_Event_Pass/Event_2025LNY_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "e7049ebc-491a-454d-3ed6-12beca2aa0ec":  {
+                                                               "templateId":  "ValorantEvent:e7049ebc-491a-454d-3ed6-12beca2aa0ec",
+                                                               "attributes":  {
+                                                                                  "uuid":  "e7049ebc-491a-454d-3ed6-12beca2aa0ec",
+                                                                                  "displayName":  "Champions 2026: Shanghai",
+                                                                                  "shortDisplayName":  "Champions 2026",
+                                                                                  "startTime":  "2026-09-24T21:00:00Z",
+                                                                                  "endTime":  "2026-10-19T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2026Champs_EventPass/Event_Champs2026_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "5fb3b50d-4f08-c45f-7c40-75baefda29f2":  {
+                                                               "templateId":  "ValorantEvent:5fb3b50d-4f08-c45f-7c40-75baefda29f2",
+                                                               "attributes":  {
+                                                                                  "uuid":  "5fb3b50d-4f08-c45f-7c40-75baefda29f2",
+                                                                                  "displayName":  "Lunar 2026 Event Pass",
+                                                                                  "shortDisplayName":  "LUNAR 2026",
+                                                                                  "startTime":  "2026-02-05T22:00:00Z",
+                                                                                  "endTime":  "2026-03-02T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2026LNY_EventPass/Event_2026LNY_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "7c4620e2-4b76-c10f-34bc-79b523c74fb0":  {
+                                                               "templateId":  "ValorantEvent:7c4620e2-4b76-c10f-34bc-79b523c74fb0",
+                                                               "attributes":  {
+                                                                                  "uuid":  "7c4620e2-4b76-c10f-34bc-79b523c74fb0",
+                                                                                  "displayName":  "VALORANT FC Event Pass",
+                                                                                  "shortDisplayName":  "VALORANT FC",
+                                                                                  "startTime":  "2026-06-23T21:00:00Z",
+                                                                                  "endTime":  "2026-07-20T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/2026Soccer_EventPass/Event_2026Soccer_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "7cfe1d41-463f-8ecd-1065-26bd66d8b138":  {
+                                                               "templateId":  "ValorantEvent:7cfe1d41-463f-8ecd-1065-26bd66d8b138",
+                                                               "attributes":  {
+                                                                                  "uuid":  "7cfe1d41-463f-8ecd-1065-26bd66d8b138",
+                                                                                  "displayName":  "Crossover",
+                                                                                  "shortDisplayName":  "Crossover Pass",
+                                                                                  "startTime":  "2022-06-22T14:00:00Z",
+                                                                                  "endTime":  "2022-07-12T21:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/E5_A1_Mirrorverse_EventPass/Event_EP5_Act1_Mirrorverse_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "64e83b27-4348-aa5b-16c4-f185748e3415":  {
+                                                               "templateId":  "ValorantEvent:64e83b27-4348-aa5b-16c4-f185748e3415",
+                                                               "attributes":  {
+                                                                                  "uuid":  "64e83b27-4348-aa5b-16c4-f185748e3415",
+                                                                                  "displayName":  "5 Years Event Pass",
+                                                                                  "shortDisplayName":  "5 Years",
+                                                                                  "startTime":  "2025-06-02T22:00:00Z",
+                                                                                  "endTime":  "2025-06-24T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/Val5_EventPass/Event_Val5_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3bd00051-4518-411d-046d-a7a554850267":  {
+                                                               "templateId":  "ValorantEvent:3bd00051-4518-411d-046d-a7a554850267",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3bd00051-4518-411d-046d-a7a554850267",
+                                                                                  "displayName":  "YR1 ANNIVERSARY PASS",
+                                                                                  "shortDisplayName":  "VAL Birthday",
+                                                                                  "startTime":  "2021-06-22T12:00:00Z",
+                                                                                  "endTime":  "2021-07-07T07:59:59Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/Val_Birthday2021_Event_Pass/Event_ValBirthday2021_DataAssetV2"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "cee09894-41d6-7000-848b-ea9de6c28f44":  {
+                                                               "templateId":  "ValorantEvent:cee09894-41d6-7000-848b-ea9de6c28f44",
+                                                               "attributes":  {
+                                                                                  "uuid":  "cee09894-41d6-7000-848b-ea9de6c28f44",
+                                                                                  "displayName":  "RiotX Arcane Pass",
+                                                                                  "shortDisplayName":  "ARCANE",
+                                                                                  "startTime":  "2021-11-05T21:00:00Z",
+                                                                                  "endTime":  "2021-11-22T22:00:00Z",
+                                                                                  "assetPath":  "ShooterGame/Content/Events/XP1_Event/XP1_Event_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           }
+              },
+    "stats":  {
+                  "attributes":  {
+                                     "sourceUrl":  "https://valorant-api.com/v1/events",
+                                     "sourceStatus":  200,
+                                     "recordCount":  18,
+                                     "gameBranch":  "release-13.11",
+                                     "gameBuildVersion":  "8"
+                                 }
+              },
+    "commandRevision":  0
+}
