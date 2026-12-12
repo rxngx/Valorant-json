@@ -1,0 +1,889 @@
+﻿{
+    "created":  "2026-12-12T05:30:06.921Z",
+    "updated":  "2026-12-12T05:30:06.921Z",
+    "rvn":  0,
+    "wipeNumber":  1,
+    "accountId":  "",
+    "profileId":  "valorant_seasons",
+    "version":  "13.11.00.6022148",
+    "items":  {
+                  "0df5adb9-4dcb-6899-1306-3e9860661dd3":  {
+                                                               "templateId":  "ValorantSeason:0df5adb9-4dcb-6899-1306-3e9860661dd3",
+                                                               "attributes":  {
+                                                                                  "uuid":  "0df5adb9-4dcb-6899-1306-3e9860661dd3",
+                                                                                  "displayName":  "Closed Beta",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2020-04-06T16:00:00Z",
+                                                                                  "endTime":  "2020-05-29T06:59:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_CB_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3f61c772-4560-cd3f-5d3f-a7ab5abda6b3":  {
+                                                               "templateId":  "ValorantSeason:3f61c772-4560-cd3f-5d3f-a7ab5abda6b3",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3f61c772-4560-cd3f-5d3f-a7ab5abda6b3",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2020-06-01T07:00:00Z",
+                                                                                  "endTime":  "2020-08-04T00:00:00Z",
+                                                                                  "parentUuid":  "fcf2c8f4-4324-e50b-2e23-718e4a3ab046",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode1_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "0530b9c4-4980-f2ee-df5d-09864cd00542":  {
+                                                               "templateId":  "ValorantSeason:0530b9c4-4980-f2ee-df5d-09864cd00542",
+                                                               "attributes":  {
+                                                                                  "uuid":  "0530b9c4-4980-f2ee-df5d-09864cd00542",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2020-08-04T00:00:00Z",
+                                                                                  "endTime":  "2020-10-13T00:00:00Z",
+                                                                                  "parentUuid":  "fcf2c8f4-4324-e50b-2e23-718e4a3ab046",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode1_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "46ea6166-4573-1128-9cea-60a15640059b":  {
+                                                               "templateId":  "ValorantSeason:46ea6166-4573-1128-9cea-60a15640059b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "46ea6166-4573-1128-9cea-60a15640059b",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2020-10-13T00:00:00Z",
+                                                                                  "endTime":  "2021-01-12T00:00:00Z",
+                                                                                  "parentUuid":  "fcf2c8f4-4324-e50b-2e23-718e4a3ab046",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode1_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "fcf2c8f4-4324-e50b-2e23-718e4a3ab046":  {
+                                                               "templateId":  "ValorantSeason:fcf2c8f4-4324-e50b-2e23-718e4a3ab046",
+                                                               "attributes":  {
+                                                                                  "uuid":  "fcf2c8f4-4324-e50b-2e23-718e4a3ab046",
+                                                                                  "displayName":  "EPISODE 1",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2020-06-01T07:00:00Z",
+                                                                                  "endTime":  "2021-01-12T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "97b6e739-44cc-ffa7-49ad-398ba502ceb0":  {
+                                                               "templateId":  "ValorantSeason:97b6e739-44cc-ffa7-49ad-398ba502ceb0",
+                                                               "attributes":  {
+                                                                                  "uuid":  "97b6e739-44cc-ffa7-49ad-398ba502ceb0",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-01-12T00:00:00Z",
+                                                                                  "endTime":  "2021-03-02T00:00:00Z",
+                                                                                  "parentUuid":  "71c81c67-4fae-ceb1-844c-aab2bb8710fa",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode2_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "ab57ef51-4e59-da91-cc8d-51a5a2b9b8ff":  {
+                                                               "templateId":  "ValorantSeason:ab57ef51-4e59-da91-cc8d-51a5a2b9b8ff",
+                                                               "attributes":  {
+                                                                                  "uuid":  "ab57ef51-4e59-da91-cc8d-51a5a2b9b8ff",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-03-02T00:00:00Z",
+                                                                                  "endTime":  "2021-04-27T00:00:00Z",
+                                                                                  "parentUuid":  "71c81c67-4fae-ceb1-844c-aab2bb8710fa",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode2_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "52e9749a-429b-7060-99fe-4595426a0cf7":  {
+                                                               "templateId":  "ValorantSeason:52e9749a-429b-7060-99fe-4595426a0cf7",
+                                                               "attributes":  {
+                                                                                  "uuid":  "52e9749a-429b-7060-99fe-4595426a0cf7",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-04-27T00:00:00Z",
+                                                                                  "endTime":  "2021-06-22T00:00:00Z",
+                                                                                  "parentUuid":  "71c81c67-4fae-ceb1-844c-aab2bb8710fa",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode2_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "71c81c67-4fae-ceb1-844c-aab2bb8710fa":  {
+                                                               "templateId":  "ValorantSeason:71c81c67-4fae-ceb1-844c-aab2bb8710fa",
+                                                               "attributes":  {
+                                                                                  "uuid":  "71c81c67-4fae-ceb1-844c-aab2bb8710fa",
+                                                                                  "displayName":  "EPISODE 2",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2021-01-12T00:00:00Z",
+                                                                                  "endTime":  "2021-06-22T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "2a27e5d2-4d30-c9e2-b15a-93b8909a442c":  {
+                                                               "templateId":  "ValorantSeason:2a27e5d2-4d30-c9e2-b15a-93b8909a442c",
+                                                               "attributes":  {
+                                                                                  "uuid":  "2a27e5d2-4d30-c9e2-b15a-93b8909a442c",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-06-22T00:00:00Z",
+                                                                                  "endTime":  "2021-09-08T00:00:00Z",
+                                                                                  "parentUuid":  "97b39124-46ce-8b55-8fd1-7cbf7ffe173f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode3_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4cb622e1-4244-6da3-7276-8daaf1c01be2":  {
+                                                               "templateId":  "ValorantSeason:4cb622e1-4244-6da3-7276-8daaf1c01be2",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4cb622e1-4244-6da3-7276-8daaf1c01be2",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-09-08T00:00:00Z",
+                                                                                  "endTime":  "2021-11-02T00:00:00Z",
+                                                                                  "parentUuid":  "97b39124-46ce-8b55-8fd1-7cbf7ffe173f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode3_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "a16955a5-4ad0-f761-5e9e-389df1c892fb":  {
+                                                               "templateId":  "ValorantSeason:a16955a5-4ad0-f761-5e9e-389df1c892fb",
+                                                               "attributes":  {
+                                                                                  "uuid":  "a16955a5-4ad0-f761-5e9e-389df1c892fb",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2021-11-02T00:00:00Z",
+                                                                                  "endTime":  "2022-01-11T00:00:00Z",
+                                                                                  "parentUuid":  "97b39124-46ce-8b55-8fd1-7cbf7ffe173f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode3_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "97b39124-46ce-8b55-8fd1-7cbf7ffe173f":  {
+                                                               "templateId":  "ValorantSeason:97b39124-46ce-8b55-8fd1-7cbf7ffe173f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "97b39124-46ce-8b55-8fd1-7cbf7ffe173f",
+                                                                                  "displayName":  "EPISODE 3",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2021-06-22T00:00:00Z",
+                                                                                  "endTime":  "2022-01-11T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "573f53ac-41a5-3a7d-d9ce-d6a6298e5704":  {
+                                                               "templateId":  "ValorantSeason:573f53ac-41a5-3a7d-d9ce-d6a6298e5704",
+                                                               "attributes":  {
+                                                                                  "uuid":  "573f53ac-41a5-3a7d-d9ce-d6a6298e5704",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-01-11T00:00:00Z",
+                                                                                  "endTime":  "2022-03-01T00:00:00Z",
+                                                                                  "parentUuid":  "808202d6-4f2b-a8ff-1feb-b3a0590ad79f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode4_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d929bc38-4ab6-7da4-94f0-ee84f8ac141e":  {
+                                                               "templateId":  "ValorantSeason:d929bc38-4ab6-7da4-94f0-ee84f8ac141e",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d929bc38-4ab6-7da4-94f0-ee84f8ac141e",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-03-01T00:00:00Z",
+                                                                                  "endTime":  "2022-04-26T00:00:00Z",
+                                                                                  "parentUuid":  "808202d6-4f2b-a8ff-1feb-b3a0590ad79f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode4_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3e47230a-463c-a301-eb7d-67bb60357d4f":  {
+                                                               "templateId":  "ValorantSeason:3e47230a-463c-a301-eb7d-67bb60357d4f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3e47230a-463c-a301-eb7d-67bb60357d4f",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-04-26T00:00:00Z",
+                                                                                  "endTime":  "2022-06-21T00:00:00Z",
+                                                                                  "parentUuid":  "808202d6-4f2b-a8ff-1feb-b3a0590ad79f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode4_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "808202d6-4f2b-a8ff-1feb-b3a0590ad79f":  {
+                                                               "templateId":  "ValorantSeason:808202d6-4f2b-a8ff-1feb-b3a0590ad79f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "808202d6-4f2b-a8ff-1feb-b3a0590ad79f",
+                                                                                  "displayName":  "EPISODE 4",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2022-01-11T00:00:00Z",
+                                                                                  "endTime":  "2022-06-21T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode4_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "67e373c7-48f7-b422-641b-079ace30b427":  {
+                                                               "templateId":  "ValorantSeason:67e373c7-48f7-b422-641b-079ace30b427",
+                                                               "attributes":  {
+                                                                                  "uuid":  "67e373c7-48f7-b422-641b-079ace30b427",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-06-21T00:00:00Z",
+                                                                                  "endTime":  "2022-08-23T00:00:00Z",
+                                                                                  "parentUuid":  "79f9d00f-433a-85d6-dfc3-60aef115e699",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode5_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "7a85de9a-4032-61a9-61d8-f4aa2b4a84b6":  {
+                                                               "templateId":  "ValorantSeason:7a85de9a-4032-61a9-61d8-f4aa2b4a84b6",
+                                                               "attributes":  {
+                                                                                  "uuid":  "7a85de9a-4032-61a9-61d8-f4aa2b4a84b6",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-08-23T00:00:00Z",
+                                                                                  "endTime":  "2022-10-18T00:00:00Z",
+                                                                                  "parentUuid":  "79f9d00f-433a-85d6-dfc3-60aef115e699",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode5_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "aca29595-40e4-01f5-3f35-b1b3d304c96e":  {
+                                                               "templateId":  "ValorantSeason:aca29595-40e4-01f5-3f35-b1b3d304c96e",
+                                                               "attributes":  {
+                                                                                  "uuid":  "aca29595-40e4-01f5-3f35-b1b3d304c96e",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2022-10-18T00:00:00Z",
+                                                                                  "endTime":  "2023-01-10T00:00:00Z",
+                                                                                  "parentUuid":  "79f9d00f-433a-85d6-dfc3-60aef115e699",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode5_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "79f9d00f-433a-85d6-dfc3-60aef115e699":  {
+                                                               "templateId":  "ValorantSeason:79f9d00f-433a-85d6-dfc3-60aef115e699",
+                                                               "attributes":  {
+                                                                                  "uuid":  "79f9d00f-433a-85d6-dfc3-60aef115e699",
+                                                                                  "displayName":  "EPISODE 5",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2022-06-21T00:00:00Z",
+                                                                                  "endTime":  "2023-01-10T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode5_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "9c91a445-4f78-1baa-a3ea-8f8aadf4914d":  {
+                                                               "templateId":  "ValorantSeason:9c91a445-4f78-1baa-a3ea-8f8aadf4914d",
+                                                               "attributes":  {
+                                                                                  "uuid":  "9c91a445-4f78-1baa-a3ea-8f8aadf4914d",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-01-10T00:00:00Z",
+                                                                                  "endTime":  "2023-03-07T00:00:00Z",
+                                                                                  "parentUuid":  "3ec8084a-4e45-4d22-d801-f8a63e5a208b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode6_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "34093c29-4306-43de-452f-3f944bde22be":  {
+                                                               "templateId":  "ValorantSeason:34093c29-4306-43de-452f-3f944bde22be",
+                                                               "attributes":  {
+                                                                                  "uuid":  "34093c29-4306-43de-452f-3f944bde22be",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-03-07T00:00:00Z",
+                                                                                  "endTime":  "2023-04-25T00:00:00Z",
+                                                                                  "parentUuid":  "3ec8084a-4e45-4d22-d801-f8a63e5a208b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode6_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "2de5423b-4aad-02ad-8d9b-c0a931958861":  {
+                                                               "templateId":  "ValorantSeason:2de5423b-4aad-02ad-8d9b-c0a931958861",
+                                                               "attributes":  {
+                                                                                  "uuid":  "2de5423b-4aad-02ad-8d9b-c0a931958861",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-04-25T00:00:00Z",
+                                                                                  "endTime":  "2023-06-27T00:00:00Z",
+                                                                                  "parentUuid":  "3ec8084a-4e45-4d22-d801-f8a63e5a208b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode6_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3ec8084a-4e45-4d22-d801-f8a63e5a208b":  {
+                                                               "templateId":  "ValorantSeason:3ec8084a-4e45-4d22-d801-f8a63e5a208b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3ec8084a-4e45-4d22-d801-f8a63e5a208b",
+                                                                                  "displayName":  "EPISODE 6",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2023-01-10T00:00:00Z",
+                                                                                  "endTime":  "2023-06-27T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode6_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "0981a882-4e7d-371a-70c4-c3b4f46c504a":  {
+                                                               "templateId":  "ValorantSeason:0981a882-4e7d-371a-70c4-c3b4f46c504a",
+                                                               "attributes":  {
+                                                                                  "uuid":  "0981a882-4e7d-371a-70c4-c3b4f46c504a",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-06-27T00:00:00Z",
+                                                                                  "endTime":  "2023-08-29T00:00:00Z",
+                                                                                  "parentUuid":  "1a2fc1de-4f58-4a89-49d0-f28b720ff76f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode7_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "03dfd004-45d4-ebfd-ab0a-948ce780dac4":  {
+                                                               "templateId":  "ValorantSeason:03dfd004-45d4-ebfd-ab0a-948ce780dac4",
+                                                               "attributes":  {
+                                                                                  "uuid":  "03dfd004-45d4-ebfd-ab0a-948ce780dac4",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-08-29T00:00:00Z",
+                                                                                  "endTime":  "2023-10-31T00:00:00Z",
+                                                                                  "parentUuid":  "1a2fc1de-4f58-4a89-49d0-f28b720ff76f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode7_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4401f9fd-4170-2e4c-4bc3-f3b4d7d150d1":  {
+                                                               "templateId":  "ValorantSeason:4401f9fd-4170-2e4c-4bc3-f3b4d7d150d1",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4401f9fd-4170-2e4c-4bc3-f3b4d7d150d1",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2023-10-31T00:00:00Z",
+                                                                                  "endTime":  "2024-01-09T00:00:00Z",
+                                                                                  "parentUuid":  "1a2fc1de-4f58-4a89-49d0-f28b720ff76f",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode7_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "1a2fc1de-4f58-4a89-49d0-f28b720ff76f":  {
+                                                               "templateId":  "ValorantSeason:1a2fc1de-4f58-4a89-49d0-f28b720ff76f",
+                                                               "attributes":  {
+                                                                                  "uuid":  "1a2fc1de-4f58-4a89-49d0-f28b720ff76f",
+                                                                                  "displayName":  "EPISODE 7",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2023-06-27T00:00:00Z",
+                                                                                  "endTime":  "2024-01-09T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode7_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "ec876e6c-43e8-fa63-ffc1-2e8d4db25525":  {
+                                                               "templateId":  "ValorantSeason:ec876e6c-43e8-fa63-ffc1-2e8d4db25525",
+                                                               "attributes":  {
+                                                                                  "uuid":  "ec876e6c-43e8-fa63-ffc1-2e8d4db25525",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-01-09T00:00:00Z",
+                                                                                  "endTime":  "2024-03-05T00:00:00Z",
+                                                                                  "parentUuid":  "843cc465-4f0a-7466-ccda-19a427f8e478",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode8_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "22d10d66-4d2a-a340-6c54-408c7bd53807":  {
+                                                               "templateId":  "ValorantSeason:22d10d66-4d2a-a340-6c54-408c7bd53807",
+                                                               "attributes":  {
+                                                                                  "uuid":  "22d10d66-4d2a-a340-6c54-408c7bd53807",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-03-05T00:00:00Z",
+                                                                                  "endTime":  "2024-04-30T00:00:00Z",
+                                                                                  "parentUuid":  "843cc465-4f0a-7466-ccda-19a427f8e478",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode8_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4539cac3-47ae-90e5-3d01-b3812ca3274e":  {
+                                                               "templateId":  "ValorantSeason:4539cac3-47ae-90e5-3d01-b3812ca3274e",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4539cac3-47ae-90e5-3d01-b3812ca3274e",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  "EPISODE 8 // ACT III",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-04-30T00:00:00Z",
+                                                                                  "endTime":  "2024-06-26T00:00:00Z",
+                                                                                  "parentUuid":  "843cc465-4f0a-7466-ccda-19a427f8e478",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode8_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "843cc465-4f0a-7466-ccda-19a427f8e478":  {
+                                                               "templateId":  "ValorantSeason:843cc465-4f0a-7466-ccda-19a427f8e478",
+                                                               "attributes":  {
+                                                                                  "uuid":  "843cc465-4f0a-7466-ccda-19a427f8e478",
+                                                                                  "displayName":  "EPISODE 8",
+                                                                                  "title":  "DEFIANCE",
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2024-01-09T00:00:00Z",
+                                                                                  "endTime":  "2024-06-26T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode8_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "52ca6698-41c1-e7de-4008-8994d2221209":  {
+                                                               "templateId":  "ValorantSeason:52ca6698-41c1-e7de-4008-8994d2221209",
+                                                               "attributes":  {
+                                                                                  "uuid":  "52ca6698-41c1-e7de-4008-8994d2221209",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  "EPISODE 9 // ACT I",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-06-26T00:00:00Z",
+                                                                                  "endTime":  "2024-08-28T00:00:00Z",
+                                                                                  "parentUuid":  "d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode9_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "292f58db-4c17-89a7-b1c0-ba988f0e9d98":  {
+                                                               "templateId":  "ValorantSeason:292f58db-4c17-89a7-b1c0-ba988f0e9d98",
+                                                               "attributes":  {
+                                                                                  "uuid":  "292f58db-4c17-89a7-b1c0-ba988f0e9d98",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  "EPISODE 9 // ACT II",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-08-28T00:00:00Z",
+                                                                                  "endTime":  "2024-10-23T00:00:00Z",
+                                                                                  "parentUuid":  "d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode9_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "dcde7346-4085-de4f-c463-2489ed47983b":  {
+                                                               "templateId":  "ValorantSeason:dcde7346-4085-de4f-c463-2489ed47983b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "dcde7346-4085-de4f-c463-2489ed47983b",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  "EPISODE 9 // ACT III",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2024-10-23T00:00:00Z",
+                                                                                  "endTime":  "2025-01-08T00:00:00Z",
+                                                                                  "parentUuid":  "d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode9_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7":  {
+                                                               "templateId":  "ValorantSeason:d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d1ad9e7a-4e3f-e8c6-eb1b-148162a5acf7",
+                                                                                  "displayName":  "EPISODE 9",
+                                                                                  "title":  "COLLISION",
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2024-06-26T00:00:00Z",
+                                                                                  "endTime":  "2025-01-08T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_Episode9_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "476b0893-4c2e-abd6-c5fe-708facff0772":  {
+                                                               "templateId":  "ValorantSeason:476b0893-4c2e-abd6-c5fe-708facff0772",
+                                                               "attributes":  {
+                                                                                  "uuid":  "476b0893-4c2e-abd6-c5fe-708facff0772",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  "V25 // ACT I",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-01-08T00:00:00Z",
+                                                                                  "endTime":  "2025-03-05T00:00:00Z",
+                                                                                  "parentUuid":  "439dd42d-4a59-9e41-b50b-1ebb6810f22c",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-1_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "16118998-4705-5813-86dd-0292a2439d90":  {
+                                                               "templateId":  "ValorantSeason:16118998-4705-5813-86dd-0292a2439d90",
+                                                               "attributes":  {
+                                                                                  "uuid":  "16118998-4705-5813-86dd-0292a2439d90",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  "V25 // ACT II",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-03-05T00:00:00Z",
+                                                                                  "endTime":  "2025-04-30T00:00:00Z",
+                                                                                  "parentUuid":  "439dd42d-4a59-9e41-b50b-1ebb6810f22c",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-1_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "aef237a0-494d-3a14-a1c8-ec8de84e309c":  {
+                                                               "templateId":  "ValorantSeason:aef237a0-494d-3a14-a1c8-ec8de84e309c",
+                                                               "attributes":  {
+                                                                                  "uuid":  "aef237a0-494d-3a14-a1c8-ec8de84e309c",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  "V25 // ACT III",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-04-30T00:00:00Z",
+                                                                                  "endTime":  "2025-06-25T00:00:00Z",
+                                                                                  "parentUuid":  "439dd42d-4a59-9e41-b50b-1ebb6810f22c",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-1_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "439dd42d-4a59-9e41-b50b-1ebb6810f22c":  {
+                                                               "templateId":  "ValorantSeason:439dd42d-4a59-9e41-b50b-1ebb6810f22c",
+                                                               "attributes":  {
+                                                                                  "uuid":  "439dd42d-4a59-9e41-b50b-1ebb6810f22c",
+                                                                                  "displayName":  "V25",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2025-01-08T00:00:00Z",
+                                                                                  "endTime":  "2025-06-25T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "ac12e9b3-47e6-9599-8fa1-0bb473e5efc7":  {
+                                                               "templateId":  "ValorantSeason:ac12e9b3-47e6-9599-8fa1-0bb473e5efc7",
+                                                               "attributes":  {
+                                                                                  "uuid":  "ac12e9b3-47e6-9599-8fa1-0bb473e5efc7",
+                                                                                  "displayName":  "ACT IV",
+                                                                                  "title":  "V25 // ACT IV",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-06-25T00:00:00Z",
+                                                                                  "endTime":  "2025-08-20T00:00:00Z",
+                                                                                  "parentUuid":  "c470d964-4bf4-1261-87aa-c484252f2d66",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-2_Act4_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "5adc33fa-4f30-2899-f131-6fba64c5dd3a":  {
+                                                               "templateId":  "ValorantSeason:5adc33fa-4f30-2899-f131-6fba64c5dd3a",
+                                                               "attributes":  {
+                                                                                  "uuid":  "5adc33fa-4f30-2899-f131-6fba64c5dd3a",
+                                                                                  "displayName":  "ACT V",
+                                                                                  "title":  "V25 // ACT V",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-08-20T00:00:00Z",
+                                                                                  "endTime":  "2025-10-15T00:00:00Z",
+                                                                                  "parentUuid":  "c470d964-4bf4-1261-87aa-c484252f2d66",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-2_Act5_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4c4b8cff-43eb-13d3-8f14-96b783c90cd2":  {
+                                                               "templateId":  "ValorantSeason:4c4b8cff-43eb-13d3-8f14-96b783c90cd2",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4c4b8cff-43eb-13d3-8f14-96b783c90cd2",
+                                                                                  "displayName":  "ACT VI",
+                                                                                  "title":  "V25 // ACT VI",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2025-10-15T00:00:00Z",
+                                                                                  "endTime":  "2026-01-07T00:00:00Z",
+                                                                                  "parentUuid":  "c470d964-4bf4-1261-87aa-c484252f2d66",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-2_Act6_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "c470d964-4bf4-1261-87aa-c484252f2d66":  {
+                                                               "templateId":  "ValorantSeason:c470d964-4bf4-1261-87aa-c484252f2d66",
+                                                               "attributes":  {
+                                                                                  "uuid":  "c470d964-4bf4-1261-87aa-c484252f2d66",
+                                                                                  "displayName":  "V25",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2025-06-25T00:00:00Z",
+                                                                                  "endTime":  "2026-01-07T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV25-2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3ea2b318-423b-cf86-25da-7cbb0eefbe2d":  {
+                                                               "templateId":  "ValorantSeason:3ea2b318-423b-cf86-25da-7cbb0eefbe2d",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3ea2b318-423b-cf86-25da-7cbb0eefbe2d",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  "V26 // ACT I",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-01-07T00:00:00Z",
+                                                                                  "endTime":  "2026-03-18T00:00:00Z",
+                                                                                  "parentUuid":  "15a01c8a-4637-7b7b-de7b-9f906719c020",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-1_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "9d85c932-4820-c060-09c3-668636d4df1b":  {
+                                                               "templateId":  "ValorantSeason:9d85c932-4820-c060-09c3-668636d4df1b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "9d85c932-4820-c060-09c3-668636d4df1b",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  "V26 // ACT II",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-03-18T00:00:00Z",
+                                                                                  "endTime":  "2026-04-29T00:00:00Z",
+                                                                                  "parentUuid":  "15a01c8a-4637-7b7b-de7b-9f906719c020",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-1_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "ce2783e8-44fc-dd48-3da3-33b5ba6c4a22":  {
+                                                               "templateId":  "ValorantSeason:ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+                                                               "attributes":  {
+                                                                                  "uuid":  "ce2783e8-44fc-dd48-3da3-33b5ba6c4a22",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  "V26 // ACT III",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-04-29T00:00:00Z",
+                                                                                  "endTime":  "2026-06-24T00:00:00Z",
+                                                                                  "parentUuid":  "15a01c8a-4637-7b7b-de7b-9f906719c020",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-1_Act3_DataAsset1"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "15a01c8a-4637-7b7b-de7b-9f906719c020":  {
+                                                               "templateId":  "ValorantSeason:15a01c8a-4637-7b7b-de7b-9f906719c020",
+                                                               "attributes":  {
+                                                                                  "uuid":  "15a01c8a-4637-7b7b-de7b-9f906719c020",
+                                                                                  "displayName":  "V26",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2026-01-07T00:00:00Z",
+                                                                                  "endTime":  "2026-06-24T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "4f0864e2-40af-28a4-de2c-0e9e64e75f23":  {
+                                                               "templateId":  "ValorantSeason:4f0864e2-40af-28a4-de2c-0e9e64e75f23",
+                                                               "attributes":  {
+                                                                                  "uuid":  "4f0864e2-40af-28a4-de2c-0e9e64e75f23",
+                                                                                  "displayName":  "ACT IV",
+                                                                                  "title":  "V26 // ACT IV",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-06-24T00:00:00Z",
+                                                                                  "endTime":  "2026-08-19T00:00:00Z",
+                                                                                  "parentUuid":  "3737c391-497a-6e82-aeb5-cc9f701f72e2",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-2_Act4_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "8102cd81-43a0-d0d7-bd59-47b8fe9bed1b":  {
+                                                               "templateId":  "ValorantSeason:8102cd81-43a0-d0d7-bd59-47b8fe9bed1b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "8102cd81-43a0-d0d7-bd59-47b8fe9bed1b",
+                                                                                  "displayName":  "ACT V",
+                                                                                  "title":  "V26 // ACT V",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-08-19T00:00:00Z",
+                                                                                  "endTime":  "2026-10-14T00:00:00Z",
+                                                                                  "parentUuid":  "3737c391-497a-6e82-aeb5-cc9f701f72e2",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-2_Act5_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "d816f426-48ea-f052-117f-9697a155b319":  {
+                                                               "templateId":  "ValorantSeason:d816f426-48ea-f052-117f-9697a155b319",
+                                                               "attributes":  {
+                                                                                  "uuid":  "d816f426-48ea-f052-117f-9697a155b319",
+                                                                                  "displayName":  "ACT VI",
+                                                                                  "title":  "V26 // ACT VI",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2026-10-14T00:00:00Z",
+                                                                                  "endTime":  "2027-01-06T00:00:00Z",
+                                                                                  "parentUuid":  "3737c391-497a-6e82-aeb5-cc9f701f72e2",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-2_Act6_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3737c391-497a-6e82-aeb5-cc9f701f72e2":  {
+                                                               "templateId":  "ValorantSeason:3737c391-497a-6e82-aeb5-cc9f701f72e2",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3737c391-497a-6e82-aeb5-cc9f701f72e2",
+                                                                                  "displayName":  "V26",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2026-06-24T00:00:00Z",
+                                                                                  "endTime":  "2027-01-06T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV26-2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "94ba7507-4dc9-ecd0-c20f-4584271b6b00":  {
+                                                               "templateId":  "ValorantSeason:94ba7507-4dc9-ecd0-c20f-4584271b6b00",
+                                                               "attributes":  {
+                                                                                  "uuid":  "94ba7507-4dc9-ecd0-c20f-4584271b6b00",
+                                                                                  "displayName":  "ACT I",
+                                                                                  "title":  "V27 // ACT I",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-01-06T00:00:00Z",
+                                                                                  "endTime":  "2027-03-17T00:00:00Z",
+                                                                                  "parentUuid":  "7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-1_Act1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "3e2a2204-42b3-88aa-239a-d8abf3bf895b":  {
+                                                               "templateId":  "ValorantSeason:3e2a2204-42b3-88aa-239a-d8abf3bf895b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "3e2a2204-42b3-88aa-239a-d8abf3bf895b",
+                                                                                  "displayName":  "ACT II",
+                                                                                  "title":  "V27 // ACT II",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-03-17T00:00:00Z",
+                                                                                  "endTime":  "2027-04-28T00:00:00Z",
+                                                                                  "parentUuid":  "7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-1_Act2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "cd767359-4da0-4904-837b-01a7f45e9faf":  {
+                                                               "templateId":  "ValorantSeason:cd767359-4da0-4904-837b-01a7f45e9faf",
+                                                               "attributes":  {
+                                                                                  "uuid":  "cd767359-4da0-4904-837b-01a7f45e9faf",
+                                                                                  "displayName":  "ACT III",
+                                                                                  "title":  "V27 // ACT III",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-04-28T00:00:00Z",
+                                                                                  "endTime":  "2027-06-23T00:00:00Z",
+                                                                                  "parentUuid":  "7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-1_Act3_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b":  {
+                                                               "templateId":  "ValorantSeason:7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b",
+                                                               "attributes":  {
+                                                                                  "uuid":  "7ac29e8f-4ab6-18ce-4d69-6b8c59fc3e2b",
+                                                                                  "displayName":  "V27",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2027-01-06T00:00:00Z",
+                                                                                  "endTime":  "2027-06-23T00:00:00Z",
+                                                                                  "parentUuid":  "dab79ada-4413-c2ce-ad61-2da0081d0351",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-1_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "f4c74863-4a2c-3af2-8032-07a2043280c7":  {
+                                                               "templateId":  "ValorantSeason:f4c74863-4a2c-3af2-8032-07a2043280c7",
+                                                               "attributes":  {
+                                                                                  "uuid":  "f4c74863-4a2c-3af2-8032-07a2043280c7",
+                                                                                  "displayName":  "ACT IV",
+                                                                                  "title":  "V27 // ACT IV",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-06-23T00:00:00Z",
+                                                                                  "endTime":  "2027-08-18T00:00:00Z",
+                                                                                  "parentUuid":  "2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-2_Act4_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "21716848-4d71-7c2a-048e-7bb1a0c65b42":  {
+                                                               "templateId":  "ValorantSeason:21716848-4d71-7c2a-048e-7bb1a0c65b42",
+                                                               "attributes":  {
+                                                                                  "uuid":  "21716848-4d71-7c2a-048e-7bb1a0c65b42",
+                                                                                  "displayName":  "ACT V",
+                                                                                  "title":  "V27 // ACT V",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-08-18T00:00:00Z",
+                                                                                  "endTime":  "2027-10-13T00:00:00Z",
+                                                                                  "parentUuid":  "2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-2_Act5_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "2d099191-4e48-453e-ec6a-0b809a8ddc70":  {
+                                                               "templateId":  "ValorantSeason:2d099191-4e48-453e-ec6a-0b809a8ddc70",
+                                                               "attributes":  {
+                                                                                  "uuid":  "2d099191-4e48-453e-ec6a-0b809a8ddc70",
+                                                                                  "displayName":  "ACT VI",
+                                                                                  "title":  "V27 // ACT VI",
+                                                                                  "type":  "EAresSeasonType::Act",
+                                                                                  "startTime":  "2027-10-13T00:00:00Z",
+                                                                                  "endTime":  "2028-01-05T00:00:00Z",
+                                                                                  "parentUuid":  "2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-2_Act6_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc":  {
+                                                               "templateId":  "ValorantSeason:2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc",
+                                                               "attributes":  {
+                                                                                  "uuid":  "2b5128cc-41ab-7ed5-dc93-d6a0b0e38ebc",
+                                                                                  "displayName":  "V27",
+                                                                                  "title":  null,
+                                                                                  "type":  null,
+                                                                                  "startTime":  "2027-06-23T00:00:00Z",
+                                                                                  "endTime":  "2028-01-05T00:00:00Z",
+                                                                                  "parentUuid":  "dab79ada-4413-c2ce-ad61-2da0081d0351",
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EpisodeV27-2_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           },
+                  "dab79ada-4413-c2ce-ad61-2da0081d0351":  {
+                                                               "templateId":  "ValorantSeason:dab79ada-4413-c2ce-ad61-2da0081d0351",
+                                                               "attributes":  {
+                                                                                  "uuid":  "dab79ada-4413-c2ce-ad61-2da0081d0351",
+                                                                                  "displayName":  "V27",
+                                                                                  "title":  null,
+                                                                                  "type":  "EAresSeasonType::Era",
+                                                                                  "startTime":  "2027-01-06T00:00:00Z",
+                                                                                  "endTime":  "2028-01-05T00:00:00Z",
+                                                                                  "parentUuid":  null,
+                                                                                  "assetPath":  "ShooterGame/Content/Seasons/Season_EraV27_DataAsset"
+                                                                              },
+                                                               "quantity":  1
+                                                           }
+              },
+    "stats":  {
+                  "attributes":  {
+                                     "sourceUrl":  "https://valorant-api.com/v1/seasons",
+                                     "sourceStatus":  200,
+                                     "recordCount":  62,
+                                     "gameBranch":  "release-13.11",
+                                     "gameBuildVersion":  "8"
+                                 }
+              },
+    "commandRevision":  0
+}
